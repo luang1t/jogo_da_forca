@@ -15,7 +15,6 @@ def menu_principal():
         2 - Esportes
         3 - Filmes
         4 - Escolher palavra
-        0 - Sair
 
         ''')
 
@@ -36,10 +35,7 @@ def menu_principal():
                             if palavra.isalpha() and len(palavra) > 0:
                                 return palavra.upper()
                             else:
-                                print("Digite apenas caracteres.")
-                    case '0':
-                        print("Obrigado por jogar!")
-                        break            
+                                print("Digite apenas caracteres.")                            
         else:
             print("Digite apenas numeros e de 1 até 4!")
 
